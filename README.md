@@ -184,14 +184,14 @@ a:hover {
 
 You can build these first in the `index.html` file and then copy them over to your `ingredients.html` and `instructions.html` files.
 
-- [ ] Type `html:5` and hit enter to insert the "boilerplate" structure
-- [ ] Update the `title` with the name of your dish
-- [ ] In the `<body>` element, add a `header`, `main`, and `footer` element
-- [ ] In the `<head>` element, update the `<title>` with the name of your dish.
-- [ ] In the `<header>` element, add  a `<h1>` with the name of your dish. 
-- [ ] In the `<header>` element, add a `<nav>` containing three hyperlinks (`<a>`) for each of your three pages.
-- [ ] In the `<main>` element, add a `<figure>` containing an `<img>` and `<figcaption>` for the recipe photo.
-- [ ] In the `<footer>` element, add a hyperlink (`<a>`) element that directs the user to your GitHub profile. It should be nested within a paragraph.
+- [x] Type `html:5` and hit enter to insert the "boilerplate" structure
+- [x] Update the `title` with the name of your dish
+- [x] In the `<body>` element, add a `header`, `main`, and `footer` element
+- [x] In the `<head>` element, update the `<title>` with the name of your dish.
+- [x] In the `<header>` element, add  a `<h1>` with the name of your dish. 
+- [x] In the `<header>` element, add a `<nav>` containing three hyperlinks (`<a>`) for each of your three pages.
+- [x] In the `<main>` element, add a `<figure>` containing an `<img>` and `<figcaption>` for the recipe photo.
+- [x] In the `<footer>` element, add a hyperlink (`<a>`) element that directs the user to your GitHub profile. It should be nested within a paragraph.
 
 **Home Page Main Content**: Next, build out the HTML content that is unique to the home page:
 
