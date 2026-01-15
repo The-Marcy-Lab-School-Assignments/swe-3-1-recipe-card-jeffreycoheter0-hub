@@ -14,3 +14,88 @@ img {
 }
 
 /* Add your CSS below */
+body {
+  background-color: rgb(182, 157, 107);
+  color: rgb(169, 17, 17);
+  /* Text Color*/
+
+  /* Add these */
+  font-family: Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  /* spacing between lines */
+  text-align: center;
+  /* left, center, right, justify */
+  max-width: auto;
+  margin: auto;
+  margin-bottom: auto;
+  margin-right: auto;
+  padding: auto;
+}
+
+h1 {
+  font-size: 3rem;
+  /* size of text */
+  color: rgb(7, 119, 82);
+}
+
+h2 {
+  font-size: 2rem;
+  color: rgb(7, 119, 82);
+  border-bottom: firebrick;
+  padding-bottom: 0%;
+}
+
+a {
+  color: white;
+  text-decoration: none;
+}
+
+/* a link when the mouse hovers over it */
+nav>a:hover {
+  background-color: rgb(208, 25, 25);
+  color: rgb(255, 255, 255);
+}
+
+section {
+  background-color: white;
+  text-align: left;
+  list-style: none;
+}
+
+.ingredients,
+.instructions {
+  color: black;
+}
+
+
+#figcaption {
+  font-style: italic;
+}
+
+
+img {
+  width: 100%;
+  border: rgb(7, 119, 82);
+}
+
+figure {
+  max-width: 300px;
+
+}
+
+
+header,
+section,
+main,
+footer,
+h1,
+h2,
+h3,
+ul,
+img {
+  margin-bottom: 1rem;
+}
+
+#tagline {
+  margin-bottom: 2rem;
+}
